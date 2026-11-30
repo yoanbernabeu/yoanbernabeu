@@ -10,7 +10,7 @@
 
 ---
 
-![Repos](https://img.shields.io/badge/Repos-155-blue?style=flat-square) ![Stars](https://img.shields.io/badge/Stars-3616-yellow?style=flat-square) ![Forks](https://img.shields.io/badge/Forks-533-green?style=flat-square) ![Followers](https://img.shields.io/badge/Followers-553-red?style=flat-square)
+![Repos](https://img.shields.io/badge/Repos-157-blue?style=flat-square) ![Stars](https://img.shields.io/badge/Stars-3633-yellow?style=flat-square) ![Forks](https://img.shields.io/badge/Forks-535-green?style=flat-square) ![Followers](https://img.shields.io/badge/Followers-554-red?style=flat-square)
 
 </div>
 
@@ -18,7 +18,7 @@
 
 | | Project | Description | ⭐ | 🍴 |
 |---|---------|-------------|----|----|
-| 1 | **[grepai](https://github.com/yoanbernabeu/grepai)** | Semantic Search & Call Graphs for AI Agents (100% Local) | 1955 | 162 |
+| 1 | **[grepai](https://github.com/yoanbernabeu/grepai)** | Semantic Search & Call Graphs for AI Agents (100% Local) | 1956 | 162 |
 | 2 | **[Cronify](https://github.com/yoanbernabeu/Cronify)** | Simply monitor your Cron | 254 | 27 |
 | 3 | **[openbento](https://github.com/yoanbernabeu/openbento)** | The open-source visual builder for stunning link-in-bio page... | 223 | 29 |
 | 4 | **[LinkTreeFreeClone](https://github.com/yoanbernabeu/LinkTreeFreeClone)** | LinkTreeFreeClone is a LinkTree clone built with Astro and T... | 103 | 38 |
@@ -28,31 +28,31 @@
 
 | Project | Description | Last Push |
 |---------|-------------|-----------|
-| **[skillcrew](https://github.com/yoanbernabeu/skillcrew)** | One skill registry for your whole team, in every AI coding a... | `Nov 22, 2026` |
-| **[homebrew-tap](https://github.com/yoanbernabeu/homebrew-tap)** | Homebrew tap for grepai - semantic code search CLI | `Nov 22, 2026` |
-| **[stackalarm](https://github.com/yoanbernabeu/stackalarm)** | Security news for your stack: an agent skill and the CLI it ... | `Nov 22, 2026` |
-| **[newsletter](https://github.com/yoanbernabeu/newsletter)** |  | `Nov 22, 2026` |
-| **[flux](https://github.com/yoanbernabeu/flux)** | Agrégateur de veille technologique RSS | `Nov 22, 2026` |
+| **[homebrew-tap](https://github.com/yoanbernabeu/homebrew-tap)** | Homebrew tap for grepai - semantic code search CLI | `Nov 29, 2026` |
+| **[Shooot](https://github.com/yoanbernabeu/Shooot)** | Native macOS screenshot tool: capture, annotate, redact, sha... | `Nov 29, 2026` |
+| **[newsletter](https://github.com/yoanbernabeu/newsletter)** |  | `Nov 29, 2026` |
+| **[flux](https://github.com/yoanbernabeu/flux)** | Agrégateur de veille technologique RSS | `Nov 29, 2026` |
+| **[youtubeboost](https://github.com/yoanbernabeu/youtubeboost)** | Give the videos in your YouTube back catalogue a second life... | `Nov 29, 2026` |
 
 ## 🛠️ Languages
 
 <p align="center">
   <img src="https://img.shields.io/badge/PHP-22.3%25-777BB4?style=flat-square" alt="PHP" />
-  <img src="https://img.shields.io/badge/TypeScript-13.3%25-3178C6?style=flat-square" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-11.7%25-F7DF1E?style=flat-square" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML-11.1%25-E34F26?style=flat-square" alt="HTML" />
-  <img src="https://img.shields.io/badge/Go-9.6%25-00ADD8?style=flat-square" alt="Go" />
-  <img src="https://img.shields.io/badge/Astro-8.9%25-555555?style=flat-square" alt="Astro" />
-  <img src="https://img.shields.io/badge/CSS-6.1%25-1572B6?style=flat-square" alt="CSS" />
-  <img src="https://img.shields.io/badge/Shell-5.1%25-89E051?style=flat-square" alt="Shell" />
-  <img src="https://img.shields.io/badge/Twig-3.9%25-555555?style=flat-square" alt="Twig" />
-  <img src="https://img.shields.io/badge/Dockerfile-2.2%25-384D54?style=flat-square" alt="Dockerfile" />
-  <img src="https://img.shields.io/badge/Makefile-1.9%25-427819?style=flat-square" alt="Makefile" />
-  <img src="https://img.shields.io/badge/Swift-1.2%25-F05138?style=flat-square" alt="Swift" />
+  <img src="https://img.shields.io/badge/TypeScript-13.1%25-3178C6?style=flat-square" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-11.6%25-F7DF1E?style=flat-square" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML-10.9%25-E34F26?style=flat-square" alt="HTML" />
+  <img src="https://img.shields.io/badge/Go-9.5%25-00ADD8?style=flat-square" alt="Go" />
+  <img src="https://img.shields.io/badge/Astro-8.8%25-555555?style=flat-square" alt="Astro" />
+  <img src="https://img.shields.io/badge/CSS-6.0%25-1572B6?style=flat-square" alt="CSS" />
+  <img src="https://img.shields.io/badge/Shell-5.0%25-89E051?style=flat-square" alt="Shell" />
+  <img src="https://img.shields.io/badge/Twig-4.1%25-555555?style=flat-square" alt="Twig" />
+  <img src="https://img.shields.io/badge/Dockerfile-2.1%25-384D54?style=flat-square" alt="Dockerfile" />
+  <img src="https://img.shields.io/badge/Makefile-2.0%25-427819?style=flat-square" alt="Makefile" />
+  <img src="https://img.shields.io/badge/Swift-1.8%25-F05138?style=flat-square" alt="Swift" />
 </p>
 
 ---
 
 <p align="center">
-  <sub>Auto-generated by <a href="https://github.com/yoanbernabeu/GitHubAutoProfil">GitHubAutoProfil</a> · Last updated: Nov 23, 2026</sub>
+  <sub>Auto-generated by <a href="https://github.com/yoanbernabeu/GitHubAutoProfil">GitHubAutoProfil</a> · Last updated: Nov 30, 2026</sub>
 </p>
